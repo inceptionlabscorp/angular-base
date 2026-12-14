@@ -2,6 +2,10 @@
 
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 16.1.1.
 
+## Publicación
+
+La publicación automática en GitHub Pages por GitHub Actions (workflow `static.yml`, que subía la carpeta `docs/`) se quitó el 2026-12-14. Un push a `main` ya no publica nada. La carpeta `docs/` sigue en el repositorio; lo que ya está publicado en Pages queda como está hasta que se cambie la fuente en Settings → Pages.
+
 ## Development server
 
 Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
